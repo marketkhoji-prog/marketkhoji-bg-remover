@@ -1,0 +1,7 @@
+runpod
+torch
+transformers
+pillow
+requests
+huggingface_hub
+scikit-image
